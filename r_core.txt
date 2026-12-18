@@ -97,8 +97,11 @@ ROI.plugin.quadprog
 optimization
 ECOSolveR
 
-# --- Machine Learning (CPU; GPU-Teil siehe Dockerfile)
+# --- Machine Learning (torch und catboost: eigene Schritte im Dockerfile)
 reticulate
+tensorflow
+keras3
+keras
 xgboost
 lightgbm
 ranger
@@ -117,7 +120,6 @@ pROC
 FNN
 rBayesianOptimization
 tfruns
-tfprobability
 
 # --- Rechnen und Parallelisierung
 RcppArmadillo

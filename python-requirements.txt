@@ -2,7 +2,6 @@
 # GPU: tensorflow[and-cuda] bringt die passenden CUDA-Bibliotheken als pip-Pakete mit
 tensorflow[and-cuda]
 keras
-tensorflow-probability
 numpy
 pandas
 pyarrow
