@@ -1,0 +1,5 @@
+# GitHub-Pakete (pak-Syntax); private Repos brauchen beim Build ein GITHUB_PAT-Secret
+sstoeckl/eventclock
+sstoeckl/InvestigatoR
+sstoeckl/pensionfinanceLi
+sstoeckl/uncertaintymeasures

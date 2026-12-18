@@ -1,0 +1,18 @@
+# Python-Pakete für das gemeinsame venv /opt/venv (RETICULATE_PYTHON), ohne Versionen (aktuell installieren)
+# GPU: tensorflow[and-cuda] bringt die passenden CUDA-Bibliotheken als pip-Pakete mit
+tensorflow[and-cuda]
+keras
+tensorflow-probability
+numpy
+pandas
+pyarrow
+openpyxl
+python-pptx
+lxml
+huggingface_hub
+requests
+pypdf
+PyYAML
+sympy
+tqdm
+esprima
